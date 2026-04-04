@@ -1,4 +1,4 @@
-package com.example.codingchallenge.characters.ui.components
+package com.example.codingchallenge.characters.components
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background

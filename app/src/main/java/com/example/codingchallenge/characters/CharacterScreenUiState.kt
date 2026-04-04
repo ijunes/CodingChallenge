@@ -1,4 +1,4 @@
-package com.example.codingchallenge.characters.ui
+package com.example.codingchallenge.characters
 
 import com.example.codingchallenge.api.model.Character
 import kotlinx.collections.immutable.ImmutableList

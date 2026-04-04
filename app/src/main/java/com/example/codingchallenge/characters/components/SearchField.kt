@@ -1,4 +1,4 @@
-package com.example.codingchallenge.characters.ui.components
+package com.example.codingchallenge.characters.components
 
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding

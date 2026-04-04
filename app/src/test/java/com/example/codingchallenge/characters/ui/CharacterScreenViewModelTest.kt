@@ -8,6 +8,8 @@ import com.example.codingchallenge.api.model.Location
 import com.example.codingchallenge.api.remote.CharactersApi
 import com.example.codingchallenge.api.remote.NotFoundException
 import com.example.codingchallenge.api.remote.RateLimitException
+import com.example.codingchallenge.characters.CharacterScreenUiState
+import com.example.codingchallenge.characters.CharacterScreenViewModel
 import io.mockk.coEvery
 import io.mockk.coVerify
 import io.mockk.mockk

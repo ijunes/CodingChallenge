@@ -1,4 +1,4 @@
-package com.example.codingchallenge.characters.ui
+package com.example.codingchallenge.characters
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope

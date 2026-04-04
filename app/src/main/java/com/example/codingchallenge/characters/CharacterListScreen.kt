@@ -1,4 +1,4 @@
-package com.example.codingchallenge.characters.ui
+package com.example.codingchallenge.characters
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -32,7 +32,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.codingchallenge.api.model.Character
 import com.example.codingchallenge.characters.ui.components.CharacterCard
-import com.example.codingchallenge.characters.ui.components.SearchField
+import com.example.codingchallenge.characters.components.SearchField
 import com.example.codingchallenge.ui.theme.CodingChallengeTheme
 import org.koin.androidx.compose.koinViewModel
 
